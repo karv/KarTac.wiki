@@ -6,3 +6,4 @@ Welcome to the KarTac wiki!
 
 # Equipamiento
 * **Espada** Agrega un skill que usa un nuevo recurso _Espada_ (se agrega automáticamente al equiparse; representa tu habilidad con la espada) que se suma con _Ataque_ para causar daño de la misma manera que Golpe
+* **Arco corto** Permite un ataque de mediana distancia, bajo daño; perfecto para apoyar y perseguir.
